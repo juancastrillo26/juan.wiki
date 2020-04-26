@@ -1,2 +1,2 @@
-[Certificacion](file:///C:/Users/compu/Downloads/diploma-git-appsco.pdf)
+![Certificado](file:///C:/Users/compu/Downloads/diploma-git-appsco.pdf)
 
