@@ -1,1 +1,2 @@
-[Certificado](https://appsco.platzi.com/@juancastrillo100/curso/1194-git-appsco/diploma/detalle/)
+[Certificacion](file:///C:/Users/compu/Downloads/diploma-git-appsco.pdf)
+
